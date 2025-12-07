@@ -1,0 +1,32 @@
+<svg viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="silverMirror" cx="35%" cy="35%" r="55%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#e6e6e6;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#b3b3b3;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Sombra -->
+  <ellipse cx="100" cy="230" rx="70" ry="15" fill="#000000" opacity="0.12"/>
+  
+  <!-- Marco decorativo -->
+  <rect x="22" y="12" width="156" height="196" rx="12" fill="#4d4d4d" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="25" y="15" width="150" height="190" rx="10" fill="#666666" stroke="#333333" stroke-width="1"/>
+  
+  <!-- Espelho prata -->
+  <rect x="35" y="25" width="130" height="170" rx="6" fill="url(#silverMirror)" stroke="#999999" stroke-width="1"/>
+  
+  <!-- Grande reflexo -->
+  <ellipse cx="65" cy="60" rx="45" ry="55" fill="#ffffff" opacity="0.4"/>
+  
+  <!-- Reflexos secundários -->
+  <circle cx="120" cy="100" r="20" fill="#ffffff" opacity="0.2"/>
+  <line x1="50" y1="40" x2="110" y2="90" stroke="#ffffff" stroke-width="1.5" opacity="0.3"/>
+  
+  <!-- Detalhe decorativo -->
+  <circle cx="100" cy="160" r="8" fill="none" stroke="#999999" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Texto -->
+  <text x="100" y="220" font-size="13" font-weight="bold" text-anchor="middle" fill="#666666">Espelhado Prata Premium</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fumeShinyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5c5c7f;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3d3d52;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1a1a26;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="mirrorReflection" cx="40%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#e6e6e6;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#999999;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Sombra -->
+  <ellipse cx="100" cy="230" rx="70" ry="15" fill="#000000" opacity="0.15"/>
+  
+  <!-- Marco espelho -->
+  <rect x="25" y="15" width="150" height="190" rx="10" fill="#2a2a3d" stroke="#0d0d1a" stroke-width="2"/>
+  
+  <!-- Espelho fumê -->
+  <rect x="35" y="25" width="130" height="170" rx="6" fill="url(#fumeShinyGradient)" stroke="#4d4d66" stroke-width="1"/>
+  
+  <!-- Reflexo de espelho -->
+  <ellipse cx="65" cy="65" rx="40" ry="50" fill="url(#mirrorReflection)"/>
+  
+  <!-- Linhas de brilho -->
+  <line x1="50" y1="40" x2="90" y2="70" stroke="#b3b3cc" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Texto -->
+  <text x="100" y="220" font-size="14" font-weight="bold" text-anchor="middle" fill="#8080a3">Espelho Fumê 6mm</text>
+</svg>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Reflexos Vidraçaria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-gem"></i>
+                    <h1>REFLEXOS</h1>
+                    <p class="subtitle">Vidraçaria</p>
+                </div>
+                <nav class="nav">
+                    <a href="index.html">Início</a>
+                    <a href="index.html#produtos">Produtos</a>
+                    <a href="orcamento.html">Orçamento</a>
+                    <a href="#" onclick="openChat(); return false;">Contato</a>
+                </nav>
+                <div class="header-actions">
+                    <button id="cart-btn" class="cart-button" style="display: none;">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER SOBRE -->
+    <section class="banner">
+        <div class="banner-content">
+            <h2>Sobre a Reflexos</h2>
+            <p>Qualidade, Transparência e Excelência em Vidros</p>
+        </div>
+    </section>
+
+    <!-- CONTEÚDO SOBRE NÓS -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <!-- HISTÓRIA -->
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3>Nossa História</h3>
+                    <p>
+                        A Reflexos Vidraçaria nasceu da paixão por qualidade e inovação no ramo vidreiro. 
+                        Com anos de experiência e dedicação, nos consolidamos como referência em São Gonçalo do Sapucaí - MG, 
+                        oferecendo produtos premium que transformam ambientes e agregam valor às construções.
+                    </p>
+                </div>
+
+                <!-- MISSÃO -->
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Nossa Missão</h3>
+                    <p>
+                        Fornecer soluções em vidros de alta qualidade, com atendimento personalizado e preços competitivos, 
+                        garantindo a satisfação total de nossos clientes. Acreditamos que cada projeto é único e merece 
+                        uma abordagem cuidadosa e profissional.
+                    </p>
+                </div>
+
+                <!-- VISÃO -->
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Nossa Visão</h3>
+                    <p>
+                        Ser a vidraçaria mais confiável e inovadora da região, reconhecida pela excelência em produtos, 
+                        serviço ao cliente e soluções criativas. Expandir nossas operações mantendo sempre os valores de 
+                        qualidade e ética que nos definem.
+                    </p>
+                </div>
+
+                <!-- VALORES -->
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Nossos Valores</h3>
+                    <p>
+                        <strong>Qualidade em primeiro lugar:</strong> Cada vidro é selecionado com rigor.
+                        <br><strong>Transparência:</strong> Orçamentos claros e honestos, sem surpresas.
+                        <br><strong>Compromisso:</strong> Prazos respeitados e atendimento excepcional.
+                        <br><strong>Inovação:</strong> Sempre buscando as melhores soluções do mercado.
+                    </p>
+                </div>
+            </div>
+
+            <!-- DIFERENCIAIS -->
+            <div class="diferenciais-section">
+                <h2>Por Que Escolher a Reflexos?</h2>
+                <div class="diferenciais-grid">
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">01</div>
+                        <h4>Variedade de Produtos</h4>
+                        <p>Vidro temperado, laminado, comum, espelhos e vidros decorativos - tudo em um só lugar!</p>
+                    </div>
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">02</div>
+                        <h4>Orçamentos Rápidos</h4>
+                        <p>Calcule seus orçamentos online em tempo real e receba propostas personalizadas instantaneamente.</p>
+                    </div>
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">03</div>
+                        <h4>Qualidade Garantida</h4>
+                        <p>Todos os nossos produtos vêm com certificação de qualidade e 2 anos de garantia.</p>
+                    </div>
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">04</div>
+                        <h4>Atendimento Personalizado</h4>
+                        <p>Nossa equipe está pronta para ajudar com consultoria técnica e recomendações especializadas.</p>
+                    </div>
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">05</div>
+                        <h4>Entrega Confiável</h4>
+                        <p>Prazos de entrega garantidos com cuidado especial no transporte dos produtos.</p>
+                    </div>
+                    <div class="diferencial-item">
+                        <div class="diferencial-number">06</div>
+                        <h4>Preços Competitivos</h4>
+                        <p>Descontos progressivos em quantidades maiores e promoções exclusivas para clientes regulares.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="about-cta">
+                <h2>Pronto para transformar seu projeto?</h2>
+                <p>Entre em contato conosco ou comece sua cotação agora mesmo!</p>
+                <div class="cta-buttons">
+                    <a href="orcamento.html" class="btn btn-primary">
+                        <i class="fas fa-file-invoice-dollar"></i> Solicitar Orçamento
+                    </a>
+                    <a href="#" onclick="openChat(); return false;" class="btn btn-secondary">
+                        <i class="fas fa-comments"></i> Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DO CHAT -->
+    <div id="chat-modal" class="modal">
+        <div class="modal-content chat-modal-content">
+            <div class="modal-header">
+                <h2>Chat com Vendedor</h2>
+                <button class="close-btn" onclick="closeChat()">&times;</button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <div class="chat-message vendor">
+                    <p>Olá! Como posso ajudá-lo? 👋</p>
+                </div>
+            </div>
+            <div class="chat-input-group">
+                <input type="text" id="chat-input" class="chat-input" placeholder="Digite sua mensagem...">
+                <button class="btn-send" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Reflexos</h4>
+                    <p>Vidraçaria moderna com os melhores produtos em vidros.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                        <li><a href="index.html#produtos">Produtos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>📧 vidracariareflexos@gmail.com</p>
+                    <p>📱 (35) 998535571</p>
+                    <p>📍 São Gonçalo do Sapucaí - MG</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Reflexos Vidraçaria. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

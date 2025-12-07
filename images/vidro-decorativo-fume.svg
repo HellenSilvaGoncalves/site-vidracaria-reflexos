@@ -1,0 +1,33 @@
+<svg viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fumeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4d4d66;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#333344;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1a1a26;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="fumShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#999999;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:#999999;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sombra -->
+  <ellipse cx="100" cy="230" rx="70" ry="15" fill="#000000" opacity="0.15"/>
+  
+  <!-- Vidro fumê -->
+  <rect x="30" y="20" width="140" height="180" rx="8" fill="url(#fumeGradient)" stroke="#1a1a26" stroke-width="2"/>
+  
+  <!-- Brilho no vidro fumê -->
+  <rect x="35" y="25" width="130" height="60" rx="6" fill="url(#fumShine)" opacity="0.6"/>
+  
+  <!-- Reflexo sutil -->
+  <line x1="45" y1="30" x2="45" y2="190" stroke="#999999" stroke-width="2" opacity="0.2"/>
+  <line x1="160" y1="30" x2="160" y2="190" stroke="#666666" stroke-width="1" opacity="0.1"/>
+  
+  <!-- Efeito de profundidade -->
+  <circle cx="100" cy="110" r="30" fill="none" stroke="#666666" stroke-width="1" opacity="0.1"/>
+  
+  <!-- Texto -->
+  <text x="100" y="220" font-size="14" font-weight="bold" text-anchor="middle" fill="#666666">Decorativo Fumê</text>
+</svg>
